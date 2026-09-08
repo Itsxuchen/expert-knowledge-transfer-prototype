@@ -1,0 +1,53 @@
+{
+  "evidence_type": "engineering_verification_only",
+  "real_model_runs": 0,
+  "real_expert_sessions": 0,
+  "recipient_bundles_checked": 6,
+  "packet_states_checked": 5,
+  "designs": [
+    {
+      "donors": 72,
+      "blocks": 12,
+      "targets": 24,
+      "run_counts": {
+        "main": 1152,
+        "ablation": 192,
+        "baseline": 48
+      },
+      "total_runs": 1392,
+      "valid": true,
+      "scope": "fixed test forms; no population-generalization or power claim"
+    },
+    {
+      "donors": 48,
+      "blocks": 12,
+      "targets": 24,
+      "run_counts": {
+        "main": 768,
+        "ablation": 96,
+        "baseline": 48
+      },
+      "total_runs": 912,
+      "valid": true,
+      "scope": "fixed test forms; no population-generalization or power claim"
+    }
+  ],
+  "recalculation_status": "PASS",
+  "fixture_states_checked": 18,
+  "core_states": 15,
+  "legal_alternatives": 3,
+  "input_change_probes": 3,
+  "release_date": "2026-09-08",
+  "release_tests_passed": 69,
+  "tests_python": "3.12.12",
+  "demo_python": "3.14.0",
+  "professional_validation": false,
+  "original_inputs_unchanged": 64,
+  "fresh_checkout_and_venv": {
+    "status": "PASS",
+    "python": "3.14.0",
+    "third_party_python_runtime_packages_required": false,
+    "external_dependency": "LibreOffice on PATH",
+    "scope": "same machine, fresh exported Git index and fresh virtual environment"
+  }
+}

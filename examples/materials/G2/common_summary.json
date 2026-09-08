@@ -1,0 +1,44 @@
+{
+  "n": 3,
+  "criteria": [
+    {
+      "criterion_id": "criterion_1",
+      "valid": 3,
+      "missing": 0,
+      "distribution": {
+        "0": 1,
+        "1": 2
+      },
+      "mean": 0.6666666666666666,
+      "description": "Approved assumptions reflect the current task facts"
+    },
+    {
+      "criterion_id": "criterion_2",
+      "valid": 3,
+      "missing": 0,
+      "distribution": {
+        "0": 1,
+        "1": 2
+      },
+      "mean": 0.6666666666666666,
+      "description": "Dependent workbook calculations follow the stated business arrangement"
+    },
+    {
+      "criterion_id": "criterion_3",
+      "valid": 3,
+      "missing": 0,
+      "distribution": {
+        "0": 2,
+        "1": 1
+      },
+      "mean": 0.3333333333333333,
+      "description": "Management note agrees with the updated workbook"
+    }
+  ],
+  "all_pass_count_bounds": [
+    0,
+    1
+  ],
+  "evidence_type": "synthetic_interface_example_not_financial_expert_data",
+  "criterion_mean_and_n_already_determine_votes": true
+}

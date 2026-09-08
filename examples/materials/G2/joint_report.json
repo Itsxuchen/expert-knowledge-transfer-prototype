@@ -1,0 +1,31 @@
+{
+  "evidence_type": "synthetic_display_only",
+  "audit_marker": "G2_REPORT_ONLY_TOKEN",
+  "linked_within_output_only": true,
+  "rows": [
+    {
+      "local_rater": 1,
+      "votes": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "local_rater": 2,
+      "votes": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "local_rater": 3,
+      "votes": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}

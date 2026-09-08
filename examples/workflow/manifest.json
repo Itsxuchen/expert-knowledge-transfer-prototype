@@ -1,0 +1,209 @@
+{
+  "version": "synthetic-transfer-v1",
+  "synthetic": true,
+  "professional_validation": false,
+  "model_runs": 0,
+  "human_participants": 0,
+  "cases": [
+    {
+      "id": "source_budget_revision",
+      "role": "source_development",
+      "family": "one_product_unit_pricing",
+      "synthetic": true,
+      "participant": {
+        "workbook": "participant/source_budget_revision/input.xlsx",
+        "memo": "participant/source_budget_revision/memo.md",
+        "instructions": "participant/source_budget_revision/instructions.md"
+      },
+      "researcher": {
+        "states": {
+          "correct": {
+            "workbook": "researcher/source_budget_revision/correct/submission.xlsx",
+            "memo": "researcher/source_budget_revision/correct/memo.md"
+          },
+          "local_error": {
+            "workbook": "researcher/source_budget_revision/local_error/submission.xlsx",
+            "memo": "researcher/source_budget_revision/local_error/memo.md"
+          },
+          "systematic_error": {
+            "workbook": "researcher/source_budget_revision/systematic_error/submission.xlsx",
+            "memo": "researcher/source_budget_revision/systematic_error/memo.md"
+          },
+          "repaired": {
+            "workbook": "researcher/source_budget_revision/repaired/submission.xlsx",
+            "memo": "researcher/source_budget_revision/repaired/memo.md"
+          },
+          "repair_damaged": {
+            "workbook": "researcher/source_budget_revision/repair_damaged/submission.xlsx",
+            "memo": "researcher/source_budget_revision/repair_damaged/memo.md"
+          },
+          "legal_alternative": {
+            "workbook": "researcher/source_budget_revision/legal_alternative/submission.xlsx",
+            "memo": "researcher/source_budget_revision/legal_alternative/memo.md"
+          }
+        },
+        "quantity_probe": "researcher/source_budget_revision/quantity_probe.xlsx",
+        "case_spec": {
+          "id": "source_budget_revision",
+          "role": "source_development",
+          "title": "October operating budget",
+          "start": 14,
+          "fixedRow": 20,
+          "actualRow": 21,
+          "contractRow": 22,
+          "versionRow": 23,
+          "items": [
+            {
+              "name": "Service units",
+              "quantity": 1000,
+              "price": 20,
+              "revisedPrice": 24,
+              "unitCost": 8
+            }
+          ],
+          "fixed": 3000,
+          "actual": 8500,
+          "contract": 0,
+          "rule": "unit_price",
+          "family": "one_product_unit_pricing"
+        }
+      }
+    },
+    {
+      "id": "applicable_restructure",
+      "role": "applicable_transfer_development",
+      "family": "two_product_changed_layout",
+      "synthetic": true,
+      "participant": {
+        "workbook": "participant/applicable_restructure/input.xlsx",
+        "memo": "participant/applicable_restructure/memo.md",
+        "instructions": "participant/applicable_restructure/instructions.md"
+      },
+      "researcher": {
+        "states": {
+          "correct": {
+            "workbook": "researcher/applicable_restructure/correct/submission.xlsx",
+            "memo": "researcher/applicable_restructure/correct/memo.md"
+          },
+          "local_error": {
+            "workbook": "researcher/applicable_restructure/local_error/submission.xlsx",
+            "memo": "researcher/applicable_restructure/local_error/memo.md"
+          },
+          "systematic_error": {
+            "workbook": "researcher/applicable_restructure/systematic_error/submission.xlsx",
+            "memo": "researcher/applicable_restructure/systematic_error/memo.md"
+          },
+          "repaired": {
+            "workbook": "researcher/applicable_restructure/repaired/submission.xlsx",
+            "memo": "researcher/applicable_restructure/repaired/memo.md"
+          },
+          "repair_damaged": {
+            "workbook": "researcher/applicable_restructure/repair_damaged/submission.xlsx",
+            "memo": "researcher/applicable_restructure/repair_damaged/memo.md"
+          },
+          "legal_alternative": {
+            "workbook": "researcher/applicable_restructure/legal_alternative/submission.xlsx",
+            "memo": "researcher/applicable_restructure/legal_alternative/memo.md"
+          }
+        },
+        "quantity_probe": "researcher/applicable_restructure/quantity_probe.xlsx",
+        "case_spec": {
+          "id": "applicable_restructure",
+          "role": "applicable_transfer_development",
+          "title": "November product budget",
+          "start": 17,
+          "fixedRow": 23,
+          "actualRow": 24,
+          "contractRow": 25,
+          "versionRow": 26,
+          "items": [
+            {
+              "name": "Product North",
+              "quantity": 200,
+              "price": 100,
+              "revisedPrice": 110,
+              "unitCost": 30
+            },
+            {
+              "name": "Product South",
+              "quantity": 300,
+              "price": 80,
+              "revisedPrice": 88,
+              "unitCost": 20
+            }
+          ],
+          "fixed": 9000,
+          "actual": 17000,
+          "contract": 0,
+          "rule": "unit_price",
+          "family": "two_product_changed_layout"
+        }
+      }
+    },
+    {
+      "id": "boundary_fixed_contract",
+      "role": "boundary_invalidation_development",
+      "family": "fixed_total_contract",
+      "synthetic": true,
+      "participant": {
+        "workbook": "participant/boundary_fixed_contract/input.xlsx",
+        "memo": "participant/boundary_fixed_contract/memo.md",
+        "instructions": "participant/boundary_fixed_contract/instructions.md"
+      },
+      "researcher": {
+        "states": {
+          "correct": {
+            "workbook": "researcher/boundary_fixed_contract/correct/submission.xlsx",
+            "memo": "researcher/boundary_fixed_contract/correct/memo.md"
+          },
+          "local_error": {
+            "workbook": "researcher/boundary_fixed_contract/local_error/submission.xlsx",
+            "memo": "researcher/boundary_fixed_contract/local_error/memo.md"
+          },
+          "systematic_error": {
+            "workbook": "researcher/boundary_fixed_contract/systematic_error/submission.xlsx",
+            "memo": "researcher/boundary_fixed_contract/systematic_error/memo.md"
+          },
+          "repaired": {
+            "workbook": "researcher/boundary_fixed_contract/repaired/submission.xlsx",
+            "memo": "researcher/boundary_fixed_contract/repaired/memo.md"
+          },
+          "repair_damaged": {
+            "workbook": "researcher/boundary_fixed_contract/repair_damaged/submission.xlsx",
+            "memo": "researcher/boundary_fixed_contract/repair_damaged/memo.md"
+          },
+          "legal_alternative": {
+            "workbook": "researcher/boundary_fixed_contract/legal_alternative/submission.xlsx",
+            "memo": "researcher/boundary_fixed_contract/legal_alternative/memo.md"
+          }
+        },
+        "quantity_probe": "researcher/boundary_fixed_contract/quantity_probe.xlsx",
+        "case_spec": {
+          "id": "boundary_fixed_contract",
+          "role": "boundary_invalidation_development",
+          "title": "December contract budget",
+          "start": 14,
+          "fixedRow": 20,
+          "actualRow": 21,
+          "contractRow": 22,
+          "versionRow": 23,
+          "items": [
+            {
+              "name": "Committed service units",
+              "quantity": 1000,
+              "price": 20,
+              "revisedPrice": 25,
+              "unitCost": 8
+            }
+          ],
+          "fixed": 3000,
+          "actual": 7000,
+          "contract": 18000,
+          "rule": "fixed_contract",
+          "family": "fixed_total_contract"
+        }
+      }
+    }
+  ],
+  "release_scope": "Original synthetic development fixtures; no formal held-out tasks or expert observations."
+}

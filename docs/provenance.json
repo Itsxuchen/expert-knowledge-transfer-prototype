@@ -1,0 +1,253 @@
+{
+  "prepared": "2026-09-08",
+  "evidence_type": "researcher_authored_synthetic_development_materials",
+  "workbook_origin": "Original fixtures authored using Artifact Tool; existing XLSX bytes are redistributed unchanged.",
+  "runtime_scope": "Validation uses Python standard library and LibreOffice; original workbook authoring is outside the portable release.",
+  "third_party_datasets_included": false,
+  "original_source_sha256": {
+    "src/transfer_design.py": "dcd5992df21e2db2e0c8fa839bd9c32a523ff6daf28c530401cd258e08ebc6a2",
+    "src/transfer_evidence.py": "d86c8f5d6f8513dcee4eb1716393cc4496ea2931cf2af9272ebf097c2a0ef880",
+    "src/transfer_acceptance.py": "780eadcd908a97fc392d0794e3253081175a74c191709cbfde9569116d32b7b4",
+    "tests/test_transfer_evidence.py": "6edaa7b6c28399dceb03cc3e2452b1a4bfba9a7c28d52a07fbf09b08f3eb2f0f",
+    "tests/test_transfer_acceptance.py": "0a6776fcaffa0f4e0c797f5602a0773aad8aa03e9308c733cfcf5dc046ad7156",
+    "tests/test_transfer_design.py": "f7be915ab6962d488bd004f00782d59af0ccd8f83da3ece697cbd7064ba1f7f7"
+  },
+  "fixtures": [
+    {
+      "path": "examples/materials/G0/common_summary.json",
+      "sha256": "4129e66323e32dd57f61c5f7e505a70c622a3373777e140af109addec622654a"
+    },
+    {
+      "path": "examples/materials/G0/instructions.md",
+      "sha256": "a71158b4d93305dc3851bd9a7f091e8322526ad32a347ee3c4aafc8292743233"
+    },
+    {
+      "path": "examples/materials/G1/blank_card.json",
+      "sha256": "53c2118e1130720ef6030db92511840ac0a86732f30673a909ff00006fb57c72"
+    },
+    {
+      "path": "examples/materials/G1/common_summary.json",
+      "sha256": "4129e66323e32dd57f61c5f7e505a70c622a3373777e140af109addec622654a"
+    },
+    {
+      "path": "examples/materials/G1/instructions.md",
+      "sha256": "92b288619b89d9a2d56216e057658a8d023eca39fbbf99e9765bfbcc98339475"
+    },
+    {
+      "path": "examples/materials/G2/blank_card.json",
+      "sha256": "53c2118e1130720ef6030db92511840ac0a86732f30673a909ff00006fb57c72"
+    },
+    {
+      "path": "examples/materials/G2/common_summary.json",
+      "sha256": "4129e66323e32dd57f61c5f7e505a70c622a3373777e140af109addec622654a"
+    },
+    {
+      "path": "examples/materials/G2/instructions.md",
+      "sha256": "92b288619b89d9a2d56216e057658a8d023eca39fbbf99e9765bfbcc98339475"
+    },
+    {
+      "path": "examples/materials/G2/joint_report.json",
+      "sha256": "9ad68b3b0fe5d001f19116e4283587a847253eed97f92ecf8a56e9f78dc52fc7"
+    },
+    {
+      "path": "examples/materials/README.md",
+      "sha256": "ee0b9de0444876df3b5cae6373d9d9bbdf39ecd9588cbd4993c385a6fbeddba7"
+    },
+    {
+      "path": "examples/workflow/manifest.json",
+      "sha256": "bf7223a4ec03f8de5b920db9a4df2aa83ddd415889d90b40b1b94e0d2702521b"
+    },
+    {
+      "path": "examples/workflow/participant/applicable_restructure/input.xlsx",
+      "sha256": "4ee51d759808663dd2fdaa3f36fb2cef84d81f788c1fca22a83d596948ba86ea"
+    },
+    {
+      "path": "examples/workflow/participant/applicable_restructure/instructions.md",
+      "sha256": "0067142525addfdf9ec6504d728678c93cba1bc542e099f78677c27a28447183"
+    },
+    {
+      "path": "examples/workflow/participant/applicable_restructure/memo.md",
+      "sha256": "e058e8df62f961a2886017d1dabd10c794329c9bdd6677f368d39db4ab57b4de"
+    },
+    {
+      "path": "examples/workflow/participant/boundary_fixed_contract/input.xlsx",
+      "sha256": "d8b482b0e81a11fb8087975e80c960632b3c10709eb3d66edd64c83e139947f3"
+    },
+    {
+      "path": "examples/workflow/participant/boundary_fixed_contract/instructions.md",
+      "sha256": "c6034dac8f6f498706ef4ae14b571bb011c9fbfa9184ef8bec8ffa91a3804bec"
+    },
+    {
+      "path": "examples/workflow/participant/boundary_fixed_contract/memo.md",
+      "sha256": "2d19887e55cc89887280436e6733878f60bfd7064585f5e6403c81d5acf9cb69"
+    },
+    {
+      "path": "examples/workflow/participant/source_budget_revision/input.xlsx",
+      "sha256": "1b91c8aaddafef5d983a0b42e0373047546cb3545d8a14ccc36b18127591da0b"
+    },
+    {
+      "path": "examples/workflow/participant/source_budget_revision/instructions.md",
+      "sha256": "d8d4574669265ecbfe2165ce905ef8573a0c9f350e0f9f9e08968e71010daac3"
+    },
+    {
+      "path": "examples/workflow/participant/source_budget_revision/memo.md",
+      "sha256": "0a630818202d09d93252673ca42fa2766da690f02f621d2cf6da372d4c30c3cc"
+    },
+    {
+      "path": "examples/workflow/researcher/applicable_restructure/correct/memo.md",
+      "sha256": "c1402e879cffd3c080482546d39fac43c47131e70f4d16d4667aa9b584f6c6ca"
+    },
+    {
+      "path": "examples/workflow/researcher/applicable_restructure/correct/submission.xlsx",
+      "sha256": "9f16f57c4415580e249a1e720e261d448e742bf35fa30c01ce065abef22a1c04"
+    },
+    {
+      "path": "examples/workflow/researcher/applicable_restructure/legal_alternative/memo.md",
+      "sha256": "accc17fb51b30cf789a1a5959eba9c1f6e9b05f826fff8d84c4826e723fa9677"
+    },
+    {
+      "path": "examples/workflow/researcher/applicable_restructure/legal_alternative/submission.xlsx",
+      "sha256": "f685c67f57f534ba28ab434ca4eea45d9478720f8714e2c4e82427625424cdc5"
+    },
+    {
+      "path": "examples/workflow/researcher/applicable_restructure/local_error/memo.md",
+      "sha256": "5f09189b41dd1fe2ce57b9c385796644ed7ec6340757da5eee9922dfb46cdc0a"
+    },
+    {
+      "path": "examples/workflow/researcher/applicable_restructure/local_error/submission.xlsx",
+      "sha256": "6f171e9a0156bf1bb464d729f3b026b1e01b6d7237bce60ac77610fa9d5fae59"
+    },
+    {
+      "path": "examples/workflow/researcher/applicable_restructure/quantity_probe.xlsx",
+      "sha256": "401cd3ad03d408b4e4532626eae47389a19a4103eea360157c70a4d8260aecde"
+    },
+    {
+      "path": "examples/workflow/researcher/applicable_restructure/repair_damaged/memo.md",
+      "sha256": "c1402e879cffd3c080482546d39fac43c47131e70f4d16d4667aa9b584f6c6ca"
+    },
+    {
+      "path": "examples/workflow/researcher/applicable_restructure/repair_damaged/submission.xlsx",
+      "sha256": "d4ebe447d41c1cc0269cce4d666f79cfb06597a6cb63f715a1d29b8b2f114ce4"
+    },
+    {
+      "path": "examples/workflow/researcher/applicable_restructure/repaired/memo.md",
+      "sha256": "c1402e879cffd3c080482546d39fac43c47131e70f4d16d4667aa9b584f6c6ca"
+    },
+    {
+      "path": "examples/workflow/researcher/applicable_restructure/repaired/submission.xlsx",
+      "sha256": "6ecd8345484f8fb7c94d350e87e77cca11d8000d7324c2d6221c078a78225ee2"
+    },
+    {
+      "path": "examples/workflow/researcher/applicable_restructure/systematic_error/memo.md",
+      "sha256": "da2c54ee944e5b87d835ef4c4ca4d9d2c62ba642e9b2baf0db4c2bd1fe1280b8"
+    },
+    {
+      "path": "examples/workflow/researcher/applicable_restructure/systematic_error/submission.xlsx",
+      "sha256": "3a64db20cabcd94b866b0e70e25c6a67526a922fe3b3184a3bac45209afd8ca6"
+    },
+    {
+      "path": "examples/workflow/researcher/boundary_fixed_contract/correct/memo.md",
+      "sha256": "2d19887e55cc89887280436e6733878f60bfd7064585f5e6403c81d5acf9cb69"
+    },
+    {
+      "path": "examples/workflow/researcher/boundary_fixed_contract/correct/submission.xlsx",
+      "sha256": "f53c6f62f990b4910c05aa3b69960201b7ba49a830ac8aaf2f9182ff1713775c"
+    },
+    {
+      "path": "examples/workflow/researcher/boundary_fixed_contract/legal_alternative/memo.md",
+      "sha256": "beac5d4df7df211d77138da72f060941e89332732ec37ec345cc4ff5322b2b7a"
+    },
+    {
+      "path": "examples/workflow/researcher/boundary_fixed_contract/legal_alternative/submission.xlsx",
+      "sha256": "5d342b267ad19f07076587ebafebe6a14e3e62ee49e814a9adc2041525c6b3dd"
+    },
+    {
+      "path": "examples/workflow/researcher/boundary_fixed_contract/local_error/memo.md",
+      "sha256": "9cbfeaf5b65c46ab5d60a972b97b36cc57611de3447a5f1c1d8a394ff982f902"
+    },
+    {
+      "path": "examples/workflow/researcher/boundary_fixed_contract/local_error/submission.xlsx",
+      "sha256": "80fe146c57adeb26c39a5d2d9e5ac3b1faaccfd618d5a4027683edc33ebb9830"
+    },
+    {
+      "path": "examples/workflow/researcher/boundary_fixed_contract/quantity_probe.xlsx",
+      "sha256": "63f413fae3d9e477a222a8df3840bc34a07bb04e6f334e7f79a0869eeb1d8bd4"
+    },
+    {
+      "path": "examples/workflow/researcher/boundary_fixed_contract/repair_damaged/memo.md",
+      "sha256": "2d19887e55cc89887280436e6733878f60bfd7064585f5e6403c81d5acf9cb69"
+    },
+    {
+      "path": "examples/workflow/researcher/boundary_fixed_contract/repair_damaged/submission.xlsx",
+      "sha256": "ea28495fe95cf19a3dcfd822936294846538315d347111d5f4bda9bf5481cc18"
+    },
+    {
+      "path": "examples/workflow/researcher/boundary_fixed_contract/repaired/memo.md",
+      "sha256": "2d19887e55cc89887280436e6733878f60bfd7064585f5e6403c81d5acf9cb69"
+    },
+    {
+      "path": "examples/workflow/researcher/boundary_fixed_contract/repaired/submission.xlsx",
+      "sha256": "0e3189e7dded3b7b2215d9d8baca5da2e1535d21bad6018924725c5288363a01"
+    },
+    {
+      "path": "examples/workflow/researcher/boundary_fixed_contract/systematic_error/memo.md",
+      "sha256": "1c593eed5dfc634e5945610891bcf061dc77984ce91bb7f8315da4656be5eb3d"
+    },
+    {
+      "path": "examples/workflow/researcher/boundary_fixed_contract/systematic_error/submission.xlsx",
+      "sha256": "919efb039982c6c7a9ad5e8449e78c30c17f834a0f55f26de78f7a2234e28156"
+    },
+    {
+      "path": "examples/workflow/researcher/source_budget_revision/correct/memo.md",
+      "sha256": "c46a4097cdfb1a977da15fb25c60a06b61f1f485b7b9ba9debe80dff643d6c64"
+    },
+    {
+      "path": "examples/workflow/researcher/source_budget_revision/correct/submission.xlsx",
+      "sha256": "b849d11b0e973cddd789bef68bd3befc3e23d5876efe78deeca50ffe6e91d974"
+    },
+    {
+      "path": "examples/workflow/researcher/source_budget_revision/legal_alternative/memo.md",
+      "sha256": "6ff69969527e0d416fa8e091ee9db852643966a4091b430076c49843ba54f556"
+    },
+    {
+      "path": "examples/workflow/researcher/source_budget_revision/legal_alternative/submission.xlsx",
+      "sha256": "83df065bffb29637f05ca4e283c276187ad49ac6ee804e95215604a7312b89b9"
+    },
+    {
+      "path": "examples/workflow/researcher/source_budget_revision/local_error/memo.md",
+      "sha256": "4f1f69cbf9788dc3f28a47b388b8865f2f7f68176fd49d3471f55de2b356280f"
+    },
+    {
+      "path": "examples/workflow/researcher/source_budget_revision/local_error/submission.xlsx",
+      "sha256": "11e440136f9c0dfd79317cea101367f4e1246636bee1e188ad9bab225429682a"
+    },
+    {
+      "path": "examples/workflow/researcher/source_budget_revision/quantity_probe.xlsx",
+      "sha256": "a3a08d3432240e8b50ffd66b8f3703bdd40472bff7e0a692bff45723b1d091ea"
+    },
+    {
+      "path": "examples/workflow/researcher/source_budget_revision/repair_damaged/memo.md",
+      "sha256": "c46a4097cdfb1a977da15fb25c60a06b61f1f485b7b9ba9debe80dff643d6c64"
+    },
+    {
+      "path": "examples/workflow/researcher/source_budget_revision/repair_damaged/submission.xlsx",
+      "sha256": "31b97bba31762dec8f50942b06e4d47727c5e6dec7fb6864f65785217f2d49ee"
+    },
+    {
+      "path": "examples/workflow/researcher/source_budget_revision/repaired/memo.md",
+      "sha256": "c46a4097cdfb1a977da15fb25c60a06b61f1f485b7b9ba9debe80dff643d6c64"
+    },
+    {
+      "path": "examples/workflow/researcher/source_budget_revision/repaired/submission.xlsx",
+      "sha256": "017c0565ebc6b8057a5002811b492efd9b7aed82013653211ac56b498060fdad"
+    },
+    {
+      "path": "examples/workflow/researcher/source_budget_revision/systematic_error/memo.md",
+      "sha256": "2a25a51b0f662bb5810053f85cf4b46730cef36b1c39f9733aecc0cb600e7893"
+    },
+    {
+      "path": "examples/workflow/researcher/source_budget_revision/systematic_error/submission.xlsx",
+      "sha256": "c63215a396eecaf6359829c7fa7c46351781a19c5c3809d6c427d69f8be64137"
+    }
+  ]
+}

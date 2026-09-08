@@ -1,0 +1,22 @@
+name: Prototype checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install test dependencies and calculation engine
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libreoffice-calc
+          python -m pip install -e '.[test]'
+      - name: Test contracts and actual spreadsheet recalculation
+        run: python -m pytest -q
+      - name: Run the complete offline demo
+        run: python -m src.demo --output-dir artifacts/ci-demo
