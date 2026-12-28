@@ -42,7 +42,7 @@ Workbook acceptance additionally needs **LibreOffice**, because cached spreadshe
 values do not establish that formulas actually recalculate.
 
 ~~~bash
-git clone https://github.com/jy01294776/expert-knowledge-transfer-prototype.git
+git clone https://github.com/Itsxuchen/expert-knowledge-transfer-prototype.git
 cd expert-knowledge-transfer-prototype
 python3 -m venv .venv
 source .venv/bin/activate
@@ -84,7 +84,7 @@ formal targets must be independently designed and held out. Do not expose the wh
 repository, evaluator references, or development answers to a recipient agent.
 Path/hash/ZIP checks are bounded checks, not a semantic leakage proof or OS sandbox.
 
-This work complements [reliable model-comparison research](https://github.com/jy01294776/apex-decision-resolution):
+This work complements [reliable model-comparison research](https://github.com/Itsxuchen/apex-decision-resolution):
 expert evidence can support current decisions, while a separate experiment can test
 whether expert labor creates knowledge for future tasks. These are distinct estimands.
 This is an independent research prototype, not an official Mercor or APEX project.
